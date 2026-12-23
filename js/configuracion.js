@@ -190,32 +190,32 @@ Te amo mucho. Feliz primera Navidad juntos, mi amor.`,
         },
 
         {
-            pregunta: "¿Quién dio el primer beso?",
+    pregunta: "¿Quién dio el primer beso?",
 
-            opciones: [
-                "Tú",
-                "Yo",
-                "Los dos a la misma vez"
-            ],
+    opciones: [
+        "Walter",
+        "Heidy",
+        "Los dos a la misma vez"
+    ],
 
-            correcta: 0,
+    correcta: 0,
 
-            mensaje: "Tú diste el primer beso. ♡"
-        },
+    mensaje: "Walter dio el primer beso. ♡"
+},
 
         {
-            pregunta: "¿Quién dijo primero te amo?",
+    pregunta: "¿Quién dijo primero te amo?",
 
-            opciones: [
-                "Tú",
-                "Yo",
-                "Los dos a la misma vez"
-            ],
+    opciones: [
+        "Walter",
+        "Heidy",
+        "Los dos a la misma vez"
+    ],
 
-            correcta: 1,
+    correcta: 1,
 
-            mensaje: "Fui yo quien dijo primero te amo. ♡"
-        },
+    mensaje: "Heidy dijo primero te amo. ♡"
+},
 
         {
             pregunta: "¿Qué pensaste cuando me volviste a ver este año?",
@@ -232,9 +232,9 @@ Te amo mucho. Feliz primera Navidad juntos, mi amor.`,
             correcta: null,
 
             mensajes: [
-                "Qué bonito saberlo. ♡",
+                "Qué bonito saberlo ♡",
                 "¿Tan seria me veía?",
-                "Esa respuesta me gusta muchísimo. ♡",
+                "Esa respuesta me gusta muchísimo ♡",
                 "¡En el mejor lío, espero!"
             ]
         }

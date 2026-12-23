@@ -246,7 +246,7 @@ Te amo mucho. Feliz primera Navidad juntos, mi amor.`,
 
     regalo: {
 
-        destino: "Marcahuasi",
+        destino: "Huancaya",
 
         fecha: "Por confirmar",
 

@@ -186,7 +186,7 @@ Te amo mucho. Feliz primera Navidad juntos, mi amor.`,
 
             correcta: 1,
 
-            mensaje: "Nuestro primer beso, en tu carro. ♡"
+            mensaje: "Nuestro primer beso, en tu carro ♡"
         },
 
         {
@@ -198,9 +198,9 @@ Te amo mucho. Feliz primera Navidad juntos, mi amor.`,
         "Los dos a la misma vez"
     ],
 
-    correcta: 0,
+    correcta: 1,
 
-    mensaje: "Walter dio el primer beso. ♡"
+    mensaje: "Heidy dio el primer beso ♡"
 },
 
         {
@@ -212,9 +212,9 @@ Te amo mucho. Feliz primera Navidad juntos, mi amor.`,
         "Los dos a la misma vez"
     ],
 
-    correcta: 1,
+    correcta: 0,
 
-    mensaje: "Heidy dijo primero te amo. ♡"
+    mensaje: "Walter dijo primero te amo ♡"
 },
 
         {

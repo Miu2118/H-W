@@ -1,0 +1,674 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <meta name="theme-color" content="#172B46">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+
+    <title>Heidy & Walter | Nuestro primer mes</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <script src="js/configuracion.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+
+    <section id="bienvenida" class="bienvenida">
+
+        <div class="decoracion decoracion-uno"></div>
+        <div class="decoracion decoracion-dos"></div>
+
+        <div class="tarjeta-bienvenida">
+
+            <div class="monograma">H & W</div>
+
+            <p class="etiqueta">UNA HISTORIA DE DOS</p>
+
+            <div class="linea-decorativa"></div>
+
+            <h1>
+                Para ti,
+                <em>Walter.</em>
+            </h1>
+
+            <p class="dedicatoria">
+                Hay cosas que merecen algo más
+                que un simple mensaje.
+            </p>
+
+            <p class="remitente">Con amor, Heidy.</p>
+
+            <button id="botonCorazon"
+                    class="boton-corazon"
+                    type="button"
+                    aria-label="Llenar el corazón">
+
+                <svg viewBox="0 0 200 190"
+                     aria-hidden="true">
+
+                    <defs>
+                        <clipPath id="recorteCorazon">
+                            <path d="M100 177
+                            C80 158 12 114 12 58
+                            C12 10 70 0 100 45
+                            C130 0 188 10 188 58
+                            C188 114 120 158 100 177Z"/>
+                        </clipPath>
+
+                        <linearGradient id="colorCorazon"
+                                        x1="0" y1="1"
+                                        x2="0" y2="0">
+
+                            <stop offset="0%"
+                                  stop-color="#172B46"/>
+
+                            <stop offset="100%"
+                                  stop-color="#D69BAE"/>
+
+                        </linearGradient>
+                    </defs>
+
+                    <path d="M100 177
+                    C80 158 12 114 12 58
+                    C12 10 70 0 100 45
+                    C130 0 188 10 188 58
+                    C188 114 120 158 100 177Z"
+                    fill="#F1E4E6"/>
+
+                    <g clip-path="url(#recorteCorazon)">
+                        <rect id="rellenoCorazon"
+                              x="0"
+                              y="190"
+                              width="200"
+                              height="190"
+                              fill="url(#colorCorazon)"/>
+                    </g>
+
+                    <path d="M100 177
+                    C80 158 12 114 12 58
+                    C12 10 70 0 100 45
+                    C130 0 188 10 188 58
+                    C188 114 120 158 100 177Z"
+                    fill="none"
+                    stroke="#172B46"
+                    stroke-width="1.5"/>
+
+                </svg>
+
+            </button>
+
+            <p id="mensajeCorazon" class="mensaje-corazon"
+               aria-live="polite">
+                Toca el corazón para abrir tu regalo
+            </p>
+
+            <div id="indicadoresCorazon"
+                 class="indicadores-corazon"
+                 aria-hidden="true">
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+            <p class="fecha-bienvenida">22 · 12 · 2026</p>
+
+        </div>
+
+        <p class="firma-inferior">
+            HECHO CON AMOR · NAVIDAD 2026
+        </p>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main id="contenidoPrincipal" hidden>
+
+
+        <!-- PORTADA -->
+
+        <header class="portada" id="inicio">
+
+            <img id="fotoPortada"
+                 class="foto-portada"
+                 alt="Heidy y Walter juntos"
+                 fetchpriority="high">
+
+            <div class="sombra-portada"></div>
+
+            <div class="portada-superior">
+                <span>H & W</span>
+                <span>NAVIDAD / 2026</span>
+            </div>
+
+            <div class="texto-portada">
+
+                <p class="etiqueta">NUESTRO PRIMER MES · NUESTRA PRIMERA NAVIDAD</p>
+
+                <h1>
+                    El comienzo
+                    <em>de nosotros.</em>
+                </h1>
+
+                <div class="linea-blanca"></div>
+
+                <h2 id="nombresPareja">
+                    Heidy & Walter
+                </h2>
+
+                <p>Desde el 22 de noviembre de 2026</p>
+
+                <a href="#musica" class="enlace-portada">
+                    Descubre nuestra historia
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- NAVEGACIÓN -->
+
+        <nav class="barra-navegacion"
+             aria-label="Navegación principal">
+
+            <a href="#inicio" class="logo">H & W</a>
+
+            <span>NUESTRA HISTORIA</span>
+
+            <button id="controlMusica"
+                    class="control-musica"
+                    type="button"
+                    aria-label="Reproducir música">
+                ♫
+            </button>
+
+        </nav>
+
+
+        <!-- CANCIÓN -->
+
+        <section id="musica" class="seccion seccion-musica">
+
+            <span class="numero-seccion">01 / NUESTRA CANCIÓN</span>
+
+            <p class="etiqueta">NUESTRA CANCIÓN</p>
+
+            <h2>Así suena <em>lo nuestro.</em></h2>
+
+            <div class="disco-contenedor">
+
+                <div id="discoVinilo" class="disco-vinilo">
+
+                    <div class="centro-vinilo">
+                        <img id="fotoDisco"
+                             alt="Fotografía de la pareja">
+                    </div>
+
+                    <div class="centro-disco"></div>
+
+                </div>
+
+            </div>
+
+            <div class="reproductor">
+
+                <p class="etiqueta">NUESTRA CANCIÓN</p>
+
+                <h3 id="tituloCancion"></h3>
+
+                <p id="artistaCancion" class="artista"></p>
+
+                <div class="progreso-musica">
+
+                    <input type="range"
+                           id="barraMusica"
+                           min="0"
+                           max="100"
+                           value="0"
+                           aria-label="Progreso de la canción">
+
+                    <div class="tiempos-musica">
+
+                        <span id="tiempoActual">0:00</span>
+                        <span id="duracionMusica">0:00</span>
+
+                    </div>
+
+                </div>
+
+                <button id="botonReproducir"
+                        class="boton-reproducir"
+                        type="button"
+                        aria-label="Reproducir canción">
+
+                    <svg id="iconoReproducir"
+                         viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path d="M8 5L19 12L8 19Z"
+                              fill="currentColor"/>
+
+                    </svg>
+
+                </button>
+
+                <p id="estadoMusica"
+                   class="estado-musica"
+                   aria-live="polite"></p>
+
+                <audio id="audioMusica"
+                       preload="metadata"
+                       loop></audio>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTADOR -->
+
+        <section id="tiempo" class="seccion seccion-tiempo">
+
+            <span class="numero-seccion">02 / NUESTRO TIEMPO</span>
+
+            <p class="etiqueta">DESDE QUE SOMOS NOSOTROS</p>
+
+            <h2>Nuestro tiempo <em>juntos.</em></h2>
+
+            <div class="fecha-especial">
+                22 · 11 · 2026
+            </div>
+
+            <div class="contador">
+
+                <div class="unidad-tiempo">
+                    <strong id="dias">00</strong>
+                    <span>DÍAS</span>
+                </div>
+
+                <div class="unidad-tiempo">
+                    <strong id="horas">00</strong>
+                    <span>HORAS</span>
+                </div>
+
+                <div class="unidad-tiempo">
+                    <strong id="minutos">00</strong>
+                    <span>MINUTOS</span>
+                </div>
+
+                <div class="unidad-tiempo">
+                    <strong id="segundos">00</strong>
+                    <span>SEGUNDOS</span>
+                </div>
+
+            </div>
+
+            <p class="frase-tiempo">
+                El primer capítulo de todos
+                los que todavía nos quedan por escribir.
+            </p>
+
+            <div class="corazon-pequeno">♡</div>
+
+        </section>
+
+
+        <!-- GALERÍA -->
+
+        <section id="galeria" class="seccion seccion-galeria">
+
+            <span class="numero-seccion">03 / NUESTRO ÁLBUM</span>
+
+            <p class="etiqueta">NUESTRO ÁLBUM</p>
+
+            <h2>Momentos que <em>guardaría siempre.</em></h2>
+
+            <p class="texto-secundario">
+                Doce recuerdos de nosotros.
+            </p>
+
+            <div id="carruselFotos"
+                 class="carrusel-fotos"
+                 tabindex="0"
+                 aria-label="Galería de doce fotografías">
+
+                <!-- JavaScript insertará las 12 fotos -->
+
+            </div>
+
+            <div class="controles-galeria">
+
+                <button id="fotoAnterior"
+                        class="boton-flecha"
+                        type="button"
+                        aria-label="Fotografía anterior">
+                    ←
+                </button>
+
+                <div class="posicion-galeria">
+
+                    <span id="numeroFoto">01 / 12</span>
+
+                    <div class="progreso-galeria">
+                        <div id="progresoFotos"></div>
+                    </div>
+
+                </div>
+
+                <button id="fotoSiguiente"
+                        class="boton-flecha"
+                        type="button"
+                        aria-label="Fotografía siguiente">
+                    →
+                </button>
+
+            </div>
+
+            <p class="texto-secundario">
+                Desliza para seguir recordando.
+            </p>
+
+        </section>
+
+
+        <!-- CARTA -->
+
+        <section id="carta" class="seccion seccion-carta">
+
+            <span class="numero-seccion">04 / UNA CARTA PARA TI</span>
+
+            <p class="etiqueta">DE MI CORAZÓN AL TUYO</p>
+
+            <h2>Hay algo que <em>quiero decirte.</em></h2>
+
+            <button id="botonSobre"
+                    class="sobre"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="cartaAbierta">
+
+                <span class="papel-sobre">
+                    <span>Para Walter</span>
+                    <small>Con amor, Heidy.</small>
+                </span>
+
+                <span class="cuerpo-sobre"></span>
+                <span class="solapa-sobre"></span>
+
+                <span class="sello">
+                    H
+                    <small>♡</small>
+                </span>
+
+            </button>
+
+            <p id="indicacionSobre"
+               class="texto-secundario">
+
+                Toca el sello para abrir mi carta.
+
+            </p>
+
+            <article id="cartaAbierta"
+                     class="carta-abierta"
+                     hidden>
+
+                <p class="etiqueta">SOLO PARA TI</p>
+
+                <h3>Mi amor:</h3>
+
+                <p id="textoCarta"></p>
+
+                <div class="firma-carta">
+                    <span>Con todo mi corazón.</span>
+                    <strong>Heidy Ampuero</strong>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- LÍNEA DEL TIEMPO -->
+
+        <section id="recuerdos" class="seccion seccion-recuerdos">
+
+            <span class="numero-seccion">05 / NUESTRA HISTORIA</span>
+
+            <p class="etiqueta">CAPÍTULO UNO</p>
+
+            <h2>Un mes lleno de <em>primeras veces.</em></h2>
+
+            <p class="texto-secundario">
+                Pequeños momentos que se convirtieron
+                en grandes recuerdos.
+            </p>
+
+            <div id="lineaTiempo" class="linea-tiempo">
+
+                <!-- JavaScript insertará los recuerdos -->
+
+            </div>
+
+            <div class="continuara">
+                <span>♡</span>
+                <p>Y esto recién comienza...</p>
+            </div>
+
+        </section>
+
+
+        <!-- JUEGO -->
+
+        <section id="juego" class="seccion seccion-juego">
+
+            <span class="numero-seccion">06 / UNA ÚLTIMA SORPRESA</span>
+
+            <div id="presentacionJuego">
+
+                <div class="icono-regalo">✧</div>
+
+                <p class="etiqueta">ANTES DE TERMINAR</p>
+
+                <h2>Una última <em>sorpresa.</em></h2>
+
+                <p class="descripcion-juego">
+                    No podía dejar que nuestro primer mes
+                    terminara sin una sorpresa más.
+                </p>
+
+                <p class="texto-secundario">
+                    Cuatro preguntas sobre nosotros
+                    y algo especial te estará esperando.
+                </p>
+
+                <button id="iniciarJuego"
+                        class="boton-principal"
+                        type="button">
+
+                    Descubrir la sorpresa
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- PREGUNTAS -->
+
+            <div id="cuestionario"
+                 class="cuestionario"
+                 hidden>
+
+                <div class="encabezado-juego">
+
+                    <span id="numeroPregunta">
+                        PREGUNTA 01 / 04
+                    </span>
+
+                    <span>H & W ♡</span>
+
+                </div>
+
+                <div class="barra-juego">
+                    <div id="progresoJuego"></div>
+                </div>
+
+                <h3 id="preguntaActual" tabindex="-1"></h3>
+
+                <div id="opcionesPregunta"
+                     class="opciones-pregunta"></div>
+
+                <p id="respuestaMensaje"
+                   class="respuesta-mensaje"
+                   aria-live="polite"></p>
+
+                <button id="siguientePregunta"
+                        class="boton-principal"
+                        type="button"
+                        hidden>
+                    Siguiente →
+                </button>
+
+            </div>
+
+
+            <!-- SORPRESA FINAL -->
+
+            <div id="sorpresaFinal"
+                 class="sorpresa-final"
+                 hidden>
+
+                <p class="etiqueta">TENEMOS UNA NUEVA AVENTURA</p>
+
+                <h2 tabindex="-1" id="tituloSorpresa">
+                    ¡Nos vamos <em>de viaje!</em>
+                </h2>
+
+                <div class="ticket-viaje">
+
+                    <div class="encabezado-ticket">
+
+                        <span>H & W · AVENTURAS</span>
+
+                        <span>VIAJE / 001</span>
+
+                    </div>
+
+                    
+<div class="paisaje-ticket">
+    <img src="recursos/fotos/marcahuasi.jpg"
+         alt="Nuestro próximo viaje a Marcahuasi">
+</div>
+
+
+                    <div class="contenido-ticket">
+
+                        <p class="etiqueta">DESTINO SORPRESA</p>
+
+                        <h3 id="destinoViaje">Marcahuasi</h3>
+
+                        <p class="subtitulo-ticket">
+                            Nuestra próxima aventura.
+                        </p>
+
+                        <div class="datos-ticket">
+
+                            <div>
+                                <span>PASAJEROS</span>
+                                <strong>Heidy Ampuero &amp; Walter Aranda</strong>
+                            </div>
+
+                            <div>
+                                <span>FECHA</span>
+                                <strong id="fechaViaje">
+                                    Por confirmar
+                                </strong>
+                            </div>
+
+                            <div>
+                                <span>OCASIÓN</span>
+                                <strong>Primer mes</strong>
+                            </div>
+
+                            <div>
+                                <span>DESTINO</span>
+                                <strong>Marcahuasi</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="separador-ticket"></div>
+
+                    <div class="pie-ticket">
+
+                        <div class="codigo-barras"
+                             aria-hidden="true"></div>
+
+                        <span>22112026 · H&W</span>
+
+                        <p>Vale simbólico por una aventura juntos</p>
+
+                    </div>
+
+                </div>
+
+                <p id="mensajeRegalo" class="mensaje-regalo"></p>
+
+                <div class="firma-final">
+                    <span>Feliz primera Navidad juntos, mi amor.</span>
+                    <strong>Heidy ♡</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+
+        <footer class="pie-pagina">
+
+            <div class="monograma">H & W</div>
+
+            <p>22 de noviembre 2026</p>
+
+            <h3>Esto es solo el comienzo.</h3>
+
+            <span>CAPÍTULO 01 — CONTINUARÁ</span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- EFECTOS DE CELEBRACIÓN -->
+
+    <div id="celebracion"
+         class="celebracion"
+         aria-hidden="true"></div>
+
+    <noscript>
+        Activa JavaScript para poder abrir este regalo.
+    </noscript>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+HEIDY & WALTER — PRIMER MES Y PRIMERA NAVIDAD
+
+1. Extrae todo el ZIP a una carpeta nueva.
+2. Abre la carpeta completa en Visual Studio Code.
+3. Abre index.html en el navegador o con Live Server.
+4. Mantén las carpetas css, js y recursos junto a index.html.
+5. Toca el corazón cinco veces. Si el navegador no inicia la música, utiliza el botón de reproducción.
+
+La carta, las preguntas, la canción y los recuerdos se configuran en js/configuracion.js.
+La firma de la carta está en index.html. El diseño está en css/estilos.css.
+Se incluyen las 12 fotografías JPEG y el MP3 del ZIP original. La portada utiliza foto03.jpeg.
+La fecha del viaje permanece por confirmar; el ticket es simbólico.
+
+Antes de generar el QR, prueba en los teléfonos reales de los destinatarios. No se ha publicado esta página. Una página estática pública no es privada por tener un QR exclusivo. Publica solamente material que tengas permiso para compartir.
